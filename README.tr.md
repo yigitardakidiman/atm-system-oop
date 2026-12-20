@@ -22,7 +22,7 @@ Konsol tabanlıdır ve temel ATM işlemlerini OOP yapısı ile simüle eder.
 ## İlgili Proje (Basit Sürüm)
 
 - **Basit ATM Uygulaması:**  
-  https://github.com/kdmn0/simple_atm_appliciation
+  https://github.com/yigitardakidiman/simple-atm-console
 
 > Bu repodaki proje, yukarıdaki basit ATM uygulamasının geliştirilmiş (OOP) sürümüdür.
 

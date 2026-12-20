@@ -22,7 +22,7 @@ It is a console-based application that simulates basic ATM operations with an OO
 ## Related Project (Simple Version)
 
 - **Simple ATM Application:**  
-  https://github.com/kdmn0/simple_atm_appliciation
+  https://github.com/yigitardakidiman/simple-atm-console
 
 > This repository contains the improved (OOP-based) version of the simple ATM application linked above.
 
