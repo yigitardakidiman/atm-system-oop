@@ -60,4 +60,4 @@ Konsol tabanlıdır ve temel ATM işlemlerini OOP yapısı ile simüle eder.
 
 ## Geliştirici
 
-**Yiğit Arda Kıdıman** / **kdmn0**
+**Yiğit Arda Kıdıman** / **yigitardakidiman**

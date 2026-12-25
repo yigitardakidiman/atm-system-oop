@@ -60,4 +60,4 @@ It is a console-based application that simulates basic ATM operations with an OO
 
 ## Developer
 
-**Yiğit Arda Kıdıman** / **kdmn0**
+**Yiğit Arda Kıdıman** / **yigitardakidiman**
